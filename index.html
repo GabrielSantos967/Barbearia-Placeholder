@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>Barbearia Estilo — Agendamento Online</title>
+  <meta name="description" content="Agende seu horário em 1 minuto. Receba lembrete automático e evite no-shows." />
+
+
+</head>
+<body>
+  <!-- ====== Header ====== -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="brand">
+        <div class="logo"><span>BE</span></div>
+        <span>Barbearia Estilo</span>
+      </a>
+      <nav style="display:flex; gap:14px; align-items:center;">
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+        <button class="btn btn-primary" id="agendarTop">Agende seu horário</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <section class="section">
+    <div class="container hero">
+      <div>
+        <div class="badges">
+          <span class="badge">Agende em 1 minuto</span>
+          <span class="badge">Lembrete automático</span>
+          <span class="badge">Pagamento no local</span>
+        </div>
+        <h1>Seu corte, seu estilo. <br/>Agendamento online sem complicação.</h1>
+        <p>Escolha o serviço, o profissional e o melhor horário. Você recebe confirmação e lembrete — sem precisar trocar dezenas de mensagens.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="agendarHero">Agendar agora</button>
+          <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+
+      <!-- Cartão de prévia do agendamento / mock -->
+      <aside class="card">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1400&auto=format&fit=crop" alt="Barbeiro trabalhando" />
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-top:12px;">
+          <div>
+            <strong>Exemplo de agenda</strong>
+            <div class="muted">Hoje · 3 horários livres</div>
+          </div>
+          <button class="btn btn-outline" id="verHorarios">Ver horários</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ====== Serviços ====== -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <h2 style="margin:0 0 16px; font-size: clamp(22px, 3vw, 32px);">Serviços</h2>
+      <p class="muted" style="margin:0 0 18px;">Transparência total. Sem taxas escondidas.</p>
+      <div class="grid">
+        <div class="tile">
+          <h3>Corte masculino</h3>
+          <p class="muted">45-60 min · lavagem inclusa</p>
+          <div class="price">R$ 50</div>
+        </div>
+        <div class="tile">
+          <h3>Barba</h3>
+          <p class="muted">30 min · toalha quente</p>
+          <div class="price">R$ 30</div>
+        </div>
+        <div class="tile">
+          <h3>Combo: corte + barba</h3>
+          <p class="muted">75-90 min</p>
+          <div class="price">R$ 70</div>
+        </div>
+        <!-- ===== Exemplos para Manicure / Nail Salon =====
+        <div class="tile">
+          <h3>Manicure simples</h3>
+          <p class="muted">45 min</p>
+          <div class="price">R$ 40</div>
+        </div>
+        <div class="tile">
+          <h3>Unha em gel</h3>
+          <p class="muted">90–120 min</p>
+          <div class="price">R$ 120</div>
+        </div>
+        <div class="tile">
+          <h3>Spa das mãos</h3>
+          <p class="muted">30 min</p>
+          <div class="price">R$ 55</div>
+        </div>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Galeria ====== -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <h2 style="margin:0 0 16px; font-size: clamp(22px, 3vw, 32px);">Galeria</h2>
+      <p class="muted" style="margin:0 0 18px;">Alguns resultados recentes.</p>
+      <div class="gallery">
+        <img src="https://midias.correiobraziliense.com.br/_midias/jpg/2024/12/11/img_9621-42896074.jpeg" alt="Corte 1" />
+        <img src="https://i.pinimg.com/736x/c7/4a/a1/c74aa11015eba5dc9443eb0cad0f51ce.jpg" alt="Corte 2" />
+        <img src="https://pvbeauty.com.br/wp-content/uploads/2024/08/corte-de-cabelo-high-fade-masculino-pv-beauty-18.webp" alt="Corte 3" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Local & Contato ====== -->
+  <section class="section" id="contato">
+    <div class="container">
+      <h2 style="margin:0 0 16px; font-size: clamp(22px, 3vw, 32px);">Onde estamos</h2>
+      <div class="grid" style="grid-template-columns: 1.2fr .8fr;">
+        <div>
+          <iframe class="map" loading="lazy" allowfullscreen
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.079649413497!2d-46.656571!3d-23.564089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c89b3b2a27%3A0x7a5b5a6a7f0b3a6e!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000" style="">
+          </iframe>
+        </div>
+        <div class="tile">
+          <h3 style="margin-top:0;">Fale com a gente</h3>
+          <p class="muted">WhatsApp: (99) 99999-9999<br/>E-mail: contato@barbeariaestilo.com.br</p>
+          <p class="muted">Endereço: Av. Exemplo, 123 — Centro, Sua Cidade</p>
+          <a class="btn btn-primary" href="https://wa.me/5599999999999" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Rodapé ====== -->
+  <footer class="footer section">
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+      <div class="muted">© 2025 Barbearia Estilo. Todos os direitos reservados.</div>
+      <div class="muted">Site demonstrativo criado por <strong>seu-nome.dev</strong></div>
+    </div>
+  </footer>
+
+  <!-- ====== Modal Agendamento (Mock) ====== -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal">
+      <header>
+        <strong>Agendar horário</strong>
+        <button class="btn btn-outline" id="closeModal">Fechar</button>
+      </header>
+      <p class="muted">Escolha um dos horários disponíveis para hoje (exemplo):</p>
+      <div class="slot-grid">
+        <div class="slot">10:30</div>
+        <div class="slot">11:15</div>
+        <div class="slot">14:00</div>
+        <div class="slot">15:30</div>
+        <div class="slot">17:00</div>
+        <div class="slot">18:15</div>
+      </div>
+      <p class="muted" style="margin-top:14px;">*Este é um exemplo visual. Integre com Calendly/Google Agenda no projeto real.</p>
+      <div style="margin-top:14px; display:flex; gap:10px;">
+        <a class="btn btn-primary" href="#" id="confirmar" aria-label="Confirmar horário">Confirmar</a>
+        <a class="btn btn-outline" href="#contato">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a class="whats" href="https://wa.me/5599999999999" target="_blank" rel="noopener">WhatsApp</a>
+
+  <!-- ====== Script básico ====== -->
+  <script>
+    const modal = document.getElementById('modal');
+    const openBtns = [document.getElementById('agendarTop'), document.getElementById('agendarHero'), document.getElementById('verHorarios')];
+    const closeBtn = document.getElementById('closeModal');
+
+    openBtns.forEach(btn => btn && btn.addEventListener('click', () => modal.style.display = 'flex'));
+    closeBtn.addEventListener('click', () => modal.style.display = 'none');
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+
+    // Feedback rápido ao clicar em um horário
+    document.querySelectorAll('.slot').forEach(s => {
+      s.addEventListener('click', () => {
+        document.querySelectorAll('.slot').forEach(x => x.style.borderColor = 'rgba(255,255,255,.12)');
+        s.style.borderColor = getComputedStyle(document.documentElement).getPropertyValue('--accent');
+        document.getElementById('confirmar').textContent = `Confirmar ${s.textContent}`;
+      });
+    });
+
+    // ===== Instruções rápidas de personalização (comentários para você) =====
+    // 1) Troque o nome e iniciais do logo no header ("Barbearia Estilo" / "BE").
+    // 2) Ajuste as cores da marca em :root (--brand e --accent).
+    // 3) Atualize a seção Serviços com os preços do cliente.
+    // 4) Substitua as imagens por fotos reais do cliente (Unsplash/Pexels enquanto for demo).
+    // 5) Troque o link do WhatsApp e o endereço.
+    // 6) Para um salão de unhas, troque o título, imagens e use os cards comentados de manicure.
+    // 7) No projeto real, integre o botão de agendar com Calendly, Google Agenda, ou plugin do seu stack.
+  </script>
+</body>
+</html>
